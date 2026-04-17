@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "c:\\cto-hosted-rfw9k2y9-bf69337e7cfa63063348b2407c4069c2e8aa82ae\\.venv\\Scripts\\python.exe",
+  "python.pythonPath": "c:\\cto-hosted-rfw9k2y9-bf69337e7cfa63063348b2407c4069c2e8aa82ae\\.venv\\Scripts\\python.exe",
+  "python.analysis.extraPaths": [
+    "./backend",
+    "./model",
+    "./edubot"
+  ]
+}
